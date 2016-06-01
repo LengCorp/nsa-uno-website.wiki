@@ -1,7 +1,8 @@
 # nsa-uno-website wiki!
 
 ## Introduction
-nsa-uno-website is the repository for the website for the NSA UNO project. 
+nsa-uno-website is the repository for the website for the NSA UNO project.
+You need to have javascript enabled to use this project.
 
 ***Setup***
 
