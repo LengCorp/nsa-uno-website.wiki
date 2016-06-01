@@ -4,7 +4,7 @@
 This is how it can look when you are on the "Logga in" tab and you are not logged in:
 ![print of the website login](http://i.imgur.com/mxznw3S.jpg)
 And this is how it looks when you are logged in (as a user named 'kalle'):
-![print of the website logout](http://i.imgur.com/exqGbBF.jpg)
+![print of the website logout](http://i.imgur.com/pqJRG3P.jpg)
 
 
 ## Purpose
