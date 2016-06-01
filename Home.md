@@ -21,9 +21,9 @@ You will also need to have a server with PHP.
 ## User views
 The website has 3 user views:
 
-* [index.php](asdas) - The front website where you can monitor your alarm, the picture you can see above.
-* [historik.php](asdafg) - History site where you can find last 15 events.
-* [login.php](asfasf) - The login site, this is where you enter username and password. You have to be logged in to use the rest of the views.
+* [index.php](https://github.com/LengCorp/nsa-uno-website/wiki/index.php) - The front website where you can monitor your alarm, the picture you can see above.
+* [historik.php](https://github.com/LengCorp/nsa-uno-website/wiki/historik.php) - History site where you can find last 15 events.
+* [login.php](https://github.com/LengCorp/nsa-uno-website/wiki/login.php) - The login site, this is where you enter username and password. You have to be logged in to use the rest of the views.
 
 Part of other files will be shown under each of the links above.
 
