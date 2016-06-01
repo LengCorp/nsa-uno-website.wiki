@@ -17,7 +17,7 @@ SELECT * FROM login WHERE username = '" . $username . "' AND password = '" . $pa
 ```
 And if that query returns a row it means it was the correct information and you will be logged in. This will set a PHP session variable to true and you will be able to reach the other pages of the website.
 
-If you click on the logout button the following coede will run:
+If you click on the logout button the following code will run:
 ```PHP
 if (isset($_POST['logout'])) {
     session_destroy();
