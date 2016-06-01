@@ -3,6 +3,7 @@
 ## Introduction
 nsa-uno-website is the repository for the website for the NSA UNO project. 
 
+### Setup
 To build the project you will need to have a database called "nsa-uno-db" set up with the following tables:
 
 * event with the columns: id, time, type
