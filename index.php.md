@@ -17,7 +17,7 @@ The purpose of this view is to show you the alarm's current status and let to ch
 As you notice the background is now red and the button changed to "Stäng av (alarmet har gått!)" which if you click on it will change the alarm status to OFF. Means that you've seen the trigger and decided to turn it off.
 
 ## Explanation
-When you enter this view this PHP function will be called:
+When you enter the view this PHP function will be called:
 
 ```PHP
 databaseSelect("index");
