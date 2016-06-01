@@ -9,6 +9,16 @@ To build the project you will need to have a database called "nsa-uno-db" set up
 * eventtype with the columns: id, type
 * login with the columns: id, username, password
 
-You will also need to have a server which can run PHP.
+You will also need to have a server with PHP.
 
 
+***Here is how the website looks like when you are logged in and monitoring your alarm:***
+
+![print of the website home](http://i.imgur.com/qqmkSxO.jpg)
+
+## User views
+The website has 3 user views:
+
+* [index.php](asdas) - The front website where you can monitor your alarm, the picture you can see above.
+* [historik.php](asdafg) - History site where you can find last 15 events.
+* [login.php](asfasf) - The login site, this is where you enter username and password. You have to be logged in to use the rest of the views.
