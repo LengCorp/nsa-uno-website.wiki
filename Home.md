@@ -22,3 +22,11 @@ The website has 3 user views:
 * [index.php](asdas) - The front website where you can monitor your alarm, the picture you can see above.
 * [historik.php](asdafg) - History site where you can find last 15 events.
 * [login.php](asfasf) - The login site, this is where you enter username and password. You have to be logged in to use the rest of the views.
+
+Part of other files will be shown under each of the links above.
+
+## Languages
+The website is built using:
+* Bootstrap, for the design.
+* jQuery, to make Ajax calls and change in the DOM (button for example).
+* PHP, to send SQL queries and process the information recieved.
